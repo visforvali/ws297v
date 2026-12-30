@@ -18,17 +18,9 @@ nav_order: 3
 # Course Description 🧐
 
 {: .important }
-> This syllabus is cross-posted in Classes\Content\Syllabus and on Discord #welcome.
-> 
-> The syllabus and calendar for this class are living documents and may be modified to better fit the needs of our class. I'll announce any changes I make in #classroom and Classes\Announcements.
+> This course prospectus (syllabus, calendar, alt-grading system, and writing assignments) is x-posted in Classes\Content\Syllabus and as a pinned post in #👋🏾welcome on Discord. If I modify the course prospectus to better fit the needs of our class, I’ll let you know in #🙋classroom on Discord and Classes\Announcements.
 
-WS 297V invites you into academic and activist conversations about different forms of feminist disability justice. You'll be introduced to antiracist, feminist, queer, and trans frameworks to explore how systems of oppression, medicalization, and normalization shape disability and disabled experience and advocacy, e.g.:
-
-- how embodied differences are constructed, interpreted, and acted upon in medical, social, educational, and professional contexts
-- how disability becomes a site for the exercise of disciplinary power and social control
-- and how we might reimagine embodied resistance, care work, and collective liberation. 
-
-We'll center disability as a complex, context-dependent social construct instead of a pathologizing, deficit-based label and destigmatize aspects of disabled experience and activism. Finally, we'll create practical toolkits for daily survival in ableist, sexist, racist, and otherwise bigoted environments.
+WS 297V invites you into academic and activist conversations about different forms of feminist disability justice. You'll be introduced to antiracist, feminist, queer, and trans frameworks to explore how systems of oppression, medicalization, and normalization shape disability and disabled experience and advocacy, e.g.: how embodied differences are constructed, interpreted, and acted upon in medical, social, educational, and professional contexts; how disability becomes a site for the exercise of disciplinary power and social control; and how we might reimagine embodied resistance, care work, and collective liberation. We'll center disability as a complex, context-dependent social construct instead of a pathologizing, deficit-based label and destigmatize aspects of disabled experience and activism. Finally, we'll create practical toolkits for daily survival in ableist, sexist, racist, and otherwise bigoted environments.
 
 # Learning Outcomes ✅
 
@@ -39,39 +31,39 @@ The idea that anyone masters anything in a semester is a myth. But you'll leave 
 - How disability justice challenges curative logics
 - How to critically analyze able-bodyminded privilege and academic ableism
 - How to strategize and mobilize using disability justice frameworks to prioritize the needs and demands of marginalized communities
-- How to teach-back critical conceptual vocabulary from key theories we take up in this class
 
 # Required Materials 💰
 
 {: .note }
-> All required readings are provided for free. They're uploaded to [Classes\Content](https://classes.pace.edu){:target="_blank"} and are linked on the [Calendar](/ws297v/){:target="_blank"} on this website.
+> All required readings are provided for free. They're uploaded to [Classes\Content\Readings](https://classes.pace.edu){:target="_blank"} and are linked on the [Calendar](/ws297v/){:target="_blank"} on this website.
 
 # Technology/Platforms 🌐
 
-This is an **online synchronous course that meets once a week using Discord** for sync sessions and sync/async text chats. We'll typically meet on Wed in sync text chat in #classroom from 9AM-10AM followed by sync voice chat from 10AM-12PM, but will have some fully sync or fully async sessions.
+Typically, we'll spend one hour (9am-10am) in a sync text chat in #🙋classroom and two hours (10am-12pm) in a "just talk" sync voice chat in 🔊🪑Sync Sessions, but we'll have some fully sync or fully async sessions as well.
 
-Outside of class, you'll read, write, and prepare for our sync class sessions, during which I'll facilitate discussion, answer and float questions, and help you interactively generate prompts and ideas for your writing.
+{: .note }
+> Make sure to check the [Calendar](https://visforvali.github.io/ws297v/){:target="_blank"} for specific meeting modalities each week!
 
-**The server invite link is on Classes\Content\Syllabus**. If you're new to Discord, check out our [Discord Tutorial](/ws297v/discord) or the [Beginner's Guide to Discord](https://support.discord.com/hc/en-us/articles/360045138571-Beginner-s-Guide-to-Discord){:target="_blank"} to get started and reach out if you need help!
+Outside of class, you'll read, think, dream, write, and cultivate a stream-of-consciousness disposition for our "just talk" voice and text chats.
+
+**The Discord server link is on Classes\Content\Syllabus**. If you're new to Discord, check out our [Discord Tutorial](/ws297v/discord) or the [Beginner's Guide to Discord](https://support.discord.com/hc/en-us/articles/360045138571-Beginner-s-Guide-to-Discord){:target="_blank"} to get started.
+
+We'll use these 2 platforms (with occasional use of Classes) this semester:
+
+- **Discord**: Discussion forum for sync class sessions, sync and async text chats, low-stakes writing assignments, workshops, and announcements
+- **Course Website**: This website, where course content is posted
 
 {: .important }
-> We won't use Classes *except* for me to do enrollment verification, collect your high-stakes writing, and share your grades with you.
-
-We'll use 2 platforms (plus occasional use of Classes) this semester:
-
-- **Discord**: Discussion forum for sync class sessions, sync and async text chats, low-stakes writing assignments, workshops, announcements
-- **Course Website**: This website, where course content is posted
-- **Classes**: Platform for submitting assignments and viewing grades
+> We will *only* use Classes for enrollment verification, assignment dropboxes for drafts of high-stakes writing, and gradebook. Announcements and readings linked to this website and/or Discord will also be x-posted to Classes.
 
 # Grading Breakdown 💯
 
 {: .note }
 > For a full description of written work, the alt-grading system, and participation and attendance policy, click the descriptions linked below or check out the full [Alt-Grading System](/ws297v/alt-grading){:target="_blank"} page.
 
-[Participation](https://visforvali.github.io/ws297v/alt-grading/#participation-){:target="_blank"} | 20% 
-[Low-Stakes Writing](https://visforvali.github.io/ws297v/alt-grading/#low-stakes-ungraded-discord-posts-%EF%B8%8F%E2%83%A3){:target="_blank"} | 20% 
-[High-Stakes Writing](https://visforvali.github.io/ws297v/alt-grading/#high-stakes-graded-writing-){:target="_blank"} | 60% 
-
+[Participation](https://visforvali.github.io/ws297v/alt-grading/#participation-){:target="_blank"} | 50% 
+[Low-Stakes Writing](https://visforvali.github.io/ws297v/alt-grading/#low-stakes-ungraded-discord-posts-%EF%B8%8F%E2%83%A3){:target="_blank"} | 25% 
+[High-Stakes Writing](https://visforvali.github.io/ws297v/alt-grading/#high-stakes-graded-writing-){:target="_blank"} | 25% 
 
 # Policies for WS 297V & Pace
 
@@ -80,17 +72,17 @@ We'll use 2 platforms (plus occasional use of Classes) this semester:
 
 ## WS 297V: Accessibility & Student Support ♿
 
-If something might affect or is affecting your academic performance, **please talk to me ASAP** so we can work together to meet your needs and the course reqs. I want you to succeed! You don't need documentation to proactively talk to me about issues impacting your learning, whether it's because of disability, mental health challenges, work, family, stress, etc., and you don't need to disclose personal info, either. **Barring emergencies, I need as much advance notice as possible to effectively accommodate you.** You don't need to disclose any more details than you wish. You can just tell me you're dealing with stuff, and we can strategize ways for you to fulfill the course requirements while taking care of yourself. **I'll do my best to accommodate you, but please be aware that my own capacities only extend so far.**
+If something might affect or is affecting your academic performance, **please talk to me ASAP** so we can work together to meet your needs and the course requirements. I want you to succeed! You don't need documentation to proactively talk to me about issues impacting your learning, whether it's because of disability, mental health challenges, work, family, stress, etc., and you don't need to disclose personal info, either. Barring emergencies, I need as much advance notice as possible to effectively accommodate you. **We will need to synchronously meet for 20 min at minimum to work out alternate arrangements. I'll do my best to accommodate you, but please be aware that my own capacities only extend so far, and I cannot implement accommodations retroactively or at the last minute.**
 
 {: .note }
-> If you select the "Check in Weekly" role on Discord in #get-roles, I'll encourage you to participate each week by DMing you every Monday with basic questions about how you're doing, if you're confused about the materials, and if you'd like to chat sometime. If you need help surmounting any anxiety about reaching out to your professors, choose this role, and reply to me when I reach out to you to get the conversation going!
+> If you select the "Check in Weekly" role on Discord in #🆔get-roles, I'll send you a Discord DM every Monday with basic questions about how you're doing, if you're confused about the materials, and if you'd like to chat sometime. If you need help surmounting any anxiety about reaching out to your professors, choose this role, and reply to me when I reach out to get the conversation going!
 
 To request an official accommodation for a qualifying disability, a student must self-identify and register with [Student Accessibility Services](https://www.pace.edu/student-accessibility-services){:target="_blank"} (SAS) for his/her/their campus. NYC SAS may be contacted at 212-346-1199 or 161 William St, 10th Floor. PLV SAS may be contacted at 914-773-3201 or the Administration Center, 861 Bedford Road, Pleasantville. 
 
 ## WS 297V: Attendance Policy 🙋
 
 {: .warning }
-> In this class, attendance doesn't mean showing up and passively existing. You have to actively participate to be counted as present. If a ballpark number helps, aim for 2-3 contributions during each sync session; in weeks when you're quieter in class, or if you're looking to boost your overall participation, aim for 2-3 substantive text chats outside of class (in addition to homework posts).
+> In this class, attendance doesn't mean showing up and passively existing &mdash; it's equivalent to participation, and participation is a significant part of your course grade. You have to actively participate in 🔊🪑Sync Sessions during voice chat sessions, in #🙋classroom during sync/async text chat sessions, and in #team during sync/async group text chat activities to be counted as present. I tally your *substantive* voice and text contributions per class. I recommend aiming for 5+ voice chats and 5+ text chats per class session. This has the added benefit of providing a participation "buffer" if you’re having an "off" week.
 
 {: .important }
 > The pandemic isn't over. For information on how to affordably protect yourself from infectious diseases, refer to this informational resource I put together on [pandemics and public health](https://vyshalimanivannan.com/pandemics-public-health/){:target="_blank"}, which includes info on current strains, long-term costs of COVID-19 and post-COVID syndromes, where to buy PPE affordably, and an abbreviated course policy on illness.
@@ -101,15 +93,13 @@ Naturally, all this can impact your class performance, gradually or suddenly. Yo
 
 Since a large part of your course grade comes from consistent, active participation, the more you post, react, and chat with each other in and out of class, the better &mdash; and since actively participating is how learning happens, it'll help you do better on assignments, too! If you miss a class, you're responsible for reaching out to me in a timely fashion to arrange alternate deadlines and make sure you're on the right track, and for submitting any written assignments, reviewing the week's materials, and asking for notes or help on Discord. 
 
-If you get sick or experience some other health challenge, communicate with me early so we can make a plan to make a plan when you're better. We'll get you caught up when you're well enough to resume participating. As a high-risk disabled individual myself, if I become sick, especially with COVID-19 or another serious illness, I'll need to aggressively rest. You'll have the materials and each other on Discord to help you continue with your learning. I'll rejoin when I'm well enough.
+I don't want any of us risking our well-being for this class, but I can only overextend myself so much &mdash; meaning I can't give unlimited extensions if everyone keeps getting sick. The more you reduce your risk of getting sick, the more likely we are to finish the course without significant interruptions to course continuity and your learning. If you get sick or experience some other health challenge, communicate with me early. We'll get you caught up when you're well enough to resume participating. As a high-risk disabled individual myself, if I become sick or require medical intervention, I'll need to aggressively rest. Course continuity won't be impacted if this happens &mdash; the course is set up such that it can function asynchronously if necessary. You'll have the materials on this website and each other on Discord to help you continue with your learning until I'm well enough to rejoin.
 
-I don't want any of us risking our well-being for this class, but I can only overextend myself so much &mdash; meaning I can't give unlimited extensions if everyone keeps getting sick. The more you reduce your risk of getting sick, the more likely we are to finish the course without significant interruptions to course continuity and your learning. 
-
-Remember, communal care, mutual aid, and compassion will get us through!
+Communal care, mutual aid, and compassion will get us through!
 
 ## Pace: Writing-Enhanced Course (WEC) ✒️
 
-This class is writing-enhanced, so writing and revision are central to learning content and achieving course goals. You'll receive detailed written handouts for each writing assignment, specifying grading criteria and clearly setting forth expectations. Writing will be thought of as a process whereby you generate ideas, receive feedback, and then revise. You'll practice their writing through a combination of low stakes, informal writing and more formal assignments. You'll receive instructor-generated feedback for revision on at least one writing assignment prior to a second submission and subsequent grading. Final drafts will be evaluated based on evaluative criteria from a checklist or rubric.
+This class is writing-enhanced, so writing and revision are central to learning content and achieving course goals. You'll receive detailed guidelines for each writing assignment, specifying grading criteria and clearly setting forth expectations. Writing will be thought of as a process whereby you generate ideas, receive feedback, and then revise. You'll practice your writing through a combination of low-stakes (informal) writing and high-stakes (formal) assignments. You'll receive instructor-generated feedback for revision on at least one writing assignment prior to a second submission and subsequent grading. Final drafts will be evaluated based on criteria provided in checklists, rubrics, and/or the course grading policy.
 
 ## Pace: Antiracism Education (ARE) ✊🏾
 
@@ -120,28 +110,30 @@ This class is an antiracism education course and fulfills the ARE requirement, s
 {: .important }
 > You're responsible for following Pace's [Academic Integrity Code](https://www.pace.edu/sites/default/files/files/student-handbook/pace-university-academic-integrity-code.pdf){:target="_blank"}. Don't invent research data, lie about engaging with a text, fabricate a source, pass off another human's responses as your own, or use GenAI. In accordance with university policy, all violations of academic integrity will be reported to your academic adviser and the Academic Conduct Committee. 
 
-Writing *is* the process of thinking and learning, so do your own work! If you use sources, including the assigned texts, cite them whether you're paraphrasing (translating the text into your own voice) or quoting (using the text's words). If a submission sounds "off" for any reason, and if you're unable to walk me through the writing choices you made and why (what you hoped to accomplish, how your thoughts and wordsmithing were supposed to get you there), then I'm unlikely to accept that submission for credit.
+Writing *is* the process of thinking and learning, so do your own work! If you use sources, including the assigned texts, cite them whether you're paraphrasing (translating the text into your own voice) or quoting (using the text's words). **If you're unable to walk me through the writing choices you made &mdash; i.e., why you made particular decisions about logic and craft, what you hoped to accomplish through those decisions, and why you thought those decisions were the most effective means of achieving your aims &mdash; then I'm unlikely to accept that submission for credit.**
 
-And because writing is thinking, large language models (LLMs) and generative AI (GenAI) technologies &mdash; which are accelerated text prediction machines designed for engagement, not learning &mdash; have no place at any stage of the writing process. Writing is painstaking work we do to refine our ideas and communicate them to others. LLMs are designed to produce plausible sounding permutations of text, with no ideas or thought behind them. They violate academic integrity. They encourage delusion. They destroy the environment. They do all this to produce synthetic, mediocre text in the name of capitalistic imperatives. They reduce your capacity for thought, across human activity. They reduce human intentionality. 
+Because writing is thinking, large language models (LLMs) and GenAI technologies &mdash; which are accelerated text prediction machines designed for engagement, not learning &mdash; have no place at any stage of the writing process. Writing is painstaking work we do to refine our ideas and communicate them to others. LLMs are designed to produce plausible sounding permutations of text, with no ideas or thought behind them. They violate academic integrity. They encourage delusion, psychosis, homicide, and suicide. They destroy the environment. They do all this to produce synthetic, mediocre text in the name of capitalistic imperatives. They reduce your capacity for human intentionality and thought across human activity.
 
 {: .warning }
 > The use of GenAI for *any* purpose isn't permitted in this class. For reasons of copyright infringement, you may not upload material from this class (my materials or your peers' submissions) to GenAI models.
 
 If you choose to risk using an LLM in this class, you need to effectively fact-check, rewrite to fit the assignment's rhetorical context and genre, provide attribution for all the sources GenAI is using, and be prepared to explain your craft choices in terms of the writing ecology they belong to.
 
-Read the rest of the [Writing without AI](https://vyshalimanivannan.com/writing-without-ai/){:target="_blank"} policy and philosophy here. And remember: GenAI/LLM use might be trendy but isn't inevitable. You do harm to yourself and to the aims of social justice by using it. If you've been using it, use this course to experiment with getting back to brain-only writing.
+Remember: GenAI/LLM use might be trendy but isn't inevitable, and you have the right to refuse to use it. You do harm to yourself and to the aims of social justice by using it. If you've been using it, use this course to experiment with getting back to brain-only writing.
+
+Here’s my full [Writing without AI](https://vyshalimanivannan.com/writing-without-ai/){:target="_blank"} policy and philosophy for instructors and students if you’re interested in learning more!
 
 ## Pace: Writing Support & Learning Commons 🧑‍🏫
 
-Writing support is available for all students at Pace University. We offer confidential one-to-one appointments (on-site or on-line), group sessions, and drop-in sessions free of charge. Students can bring writing from all disciplines and at all stages of the writing process, from outlines to completed drafts. Students are encouraged to bring all types of writing, including resumes, internship and graduate school applications, and personal creative work. We are dedicated to developing independent learners through purposeful interactions with trained, well-qualified peer and professional staff. Check out our [writing services and current hours of operation](https://www.pace.edu/learning-commons/services-current-students){:target="_blank"} and use [TracCloud](https://www.pace.edu/sites/default/files/2022-11/learning-commons-making-appointments-using-trac-cloud.pdf){:target="_blank"} to schedule an appointment. 
+Writing support is available for all students at Pace University. We offer confidential one-to-one appointments (on-site or on-line), group sessions, and drop-in sessions free of charge. Students can bring writing from all disciplines and at all stages of the writing process, from outlines to completed drafts. Students are encouraged to bring all types of writing, including resumes, internship and graduate school applications, and personal creative work. We are dedicated to developing independent learners through purposeful interactions with trained, well-qualified peer and professional staff, such as:
 
-The Learning Commons uses an array of programs and a holistic approach to assist students with academic skills and content knowledge. We are dedicated to developing independent learners through purposeful interactions with trained, well-qualified peer and professional staff, such as:
+- **Content Support Services**: Content tutoring, exam review sessions, and content preparation/support workshops
+- **Academic Skills Services**: Small group peer mentoring, academic skills workshops, and individual academic development
+- **Writing Support Services**: Writing tutoring and writing preparation/support workshops
 
-- **Content Support Services**: Content tutoring, exam review sessions, and content preparation/support workshops.
-- **Academic Skills Services**: Small group peer mentoring, academic skills workshops, and individual academic development.
-- **Writing Support Services**: Writing tutoring and writing preparation/support workshops.
+Check out our [writing services and current hours of operation](https://www.pace.edu/learning-commons/services-current-students){:target="_blank"} and use [TracCloud](https://www.pace.edu/sites/default/files/2022-11/learning-commons-making-appointments-using-trac-cloud.pdf){:target="_blank"} to schedule an appointment.
 
-Questions? Please email [LC_PLV@pace.edu](mailto:LC_PLV@pace.edu) or [LC_NYC@pace.edu](mailto:LC_NYC@pace.edu), or visit (PLV: Mortola Library 3rd Fl; NYC: 15 Beekman 7th Fl).
+If you have other questions, please email [LC_PLV@pace.edu](mailto:LC_PLV@pace.edu) or [LC_NYC@pace.edu](mailto:LC_NYC@pace.edu), or visit Mortola Library, 3rd Fl (PLV) or 15 Beekman 7th Fl (NYC).
 
 ## Pace: Safety Statement 🦺
 
