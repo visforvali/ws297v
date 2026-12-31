@@ -7,7 +7,7 @@ title: Week 16 - Departures
 
 📖 Read the drafts your teammmates submitted for workshop
 
-May 13
+May 12
 : **Async**{: .label .label-purple-custom } Finalizing Your Projects
     : &nbsp;   
 : **Text-only**{: .label .label-yellow-custom } Drafting, revision, final Q&A

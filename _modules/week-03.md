@@ -7,7 +7,7 @@ title: Week 3 - Curative Violence
 
 📖 Read Eli Clare, ["The Ideology of Cure"](/ws297v/assets/texts/clare_ideology_of_cure.pdf){:target="_blank"}   
 
-Feb 11
+Feb 10
 : **Post by 9am**{: .label .label-red-custom} Choose *one* of: [Stumbling Blocks](https://visforvali.github.io/ws297v/prompts/#stumbling-blocks){:target="_blank"}, [Truth to Power](https://visforvali.github.io/ws297v/prompts/#truth-to-power){:target="_blank"}, [Just Curious](https://visforvali.github.io/ws297v/prompts/#just-curious){:target="_blank"}
   : &nbsp;
 : **Lecture**{: .label .label-purple-custom} Curative Violence 

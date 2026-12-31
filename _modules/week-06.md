@@ -8,7 +8,7 @@ title: Week 6 - Managing Stigma
 📖 Read Tobin Siebers, ["Disability as Masquerade"](/ws297v/assets/texts/siebers_disability_as_masquerade.pdf){:target="_blank"}   
 📖 Read Cindy LaCom, ["The Politics of Shit in Disability Studies"](https://dsq-sds.org/article/id/683/){:target="_blank"} 
 
-Mar 4
+Mar 3
 : **Post by 9am**{: .label .label-red-custom } Choose *one* of: [Just Curious](https://visforvali.github.io/ws297v/prompts/#just-curious){:target="_blank"}, [Annotation](https://visforvali.github.io/ws297v/prompts/#annotation){:target="_blank"}, [I Hope This Email Finds You](https://visforvali.github.io/ws297v/prompts/#i-hope-this-email-finds-you){:target="_blank"}
   : &nbsp;
 : **Lecture**{: .label .label-purple-custom} Managing Stigma

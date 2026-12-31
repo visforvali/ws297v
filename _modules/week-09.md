@@ -8,7 +8,9 @@ title: Week 9 - Claiming Unwellness
 📖 Read Mimi Khuc, ["Touring the Abyss"](/ws297v/assets/texts/khuc_dear_elia.pdf){:target="_blank"}   
 📖 Read Shayda Kafai, ["The Mad Border-Body"](https://dsq-sds.org/article/id/181/){:target="_blank"}   
 
-Mar 25
+SPRING BREAK
+
+Mar 24
 : **Post by 9am**{: .label .label-red-custom } Choose *one* of: [Just Curious](https://visforvali.github.io/ws297v/prompts/#just-curious){:target="_blank"}, [Annotation](https://visforvali.github.io/ws297v/prompts/#annotation){:target="_blank"}, [Loved Lines](https://visforvali.github.io/ws297v/prompts/#loved-lines){:target="_blank"}
   : &nbsp;
 : **Lecture**{: .label .label-purple-custom} Claiming Unwellness

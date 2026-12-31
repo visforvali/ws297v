@@ -10,7 +10,7 @@ title: Week 1 - Settling In
 📖 Read Sins Invalid, ["10 Principles of Disability Justice"](/ws297v/assets/texts/sins_invalid_skin_tooth_bone.pdf){:target="_blank"} \
 📖 Read Leah Piepzna-Samarasinha, ["Crip Emotional Intelligence"](/ws297v/assets/texts/piepzna-samarasinha_crip_emotional_intelligence.pdf){:target="_blank"}
 
-Jan 28
+Jan 27
 : **Lecture**{: .label .label-purple-custom} Settling In
   : [slides](https://docs.google.com/presentation/d/1q-pqA6P9Jz1btvJLU215Ev1bTEpWL-H58MsOH6cMaKc/edit){:target="_blank"}
 : **Discussion**{: .label .label-blue-custom} Sins Invalid; Piepzna-Samarasinha

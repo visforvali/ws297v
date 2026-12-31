@@ -8,7 +8,7 @@ title: Week 12 - Care Work & Crip Kinship
 📖 Read Mia Mingus, ["Access Intimacy, Interdependence, and Disability Justice"](https://leavingevidence.wordpress.com/2017/04/12/access-intimacy-interdependence-and-disability-justice/){:target="_blank"}   
 📖 Read Carolyn Lazard, ["How to Be a Person in the Age of Autoimmunity"](https://projectrowhouses.org/howtobeapersonintheageofautoimmunity/){:target="_blank"}   
 
-Apr 15
+Apr 14
 : **Post by 9am**{: .label .label-red-custom } Choose *one* of: [Feminist Disability Justice Poetics](https://visforvali.github.io/ws297v/prompts/#feminist-disability-justice-poetics){:target="_blank"}, [Why](https://visforvali.github.io/ws297v/prompts/#why){:target="_blank"}, [Just Curious](https://visforvali.github.io/ws297v/prompts/#just-curious){:target="_blank"}
   : &nbsp;
 : **Lecture**{: .label .label-purple-custom} Care Work & Crip Kinship
