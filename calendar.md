@@ -6,7 +6,7 @@ nav_order: 1
 permalink: /:path/
 seo:
   type: Course
-  name: WS 297Y
+  name: WS 297V
 ---
 
 #  Feminist Disability Justice
@@ -31,7 +31,7 @@ seo:
 > For a quicker response to questions or project help, ask in #🙋classroom or #team on Discord. Please note that I deprioritize questions about course material/logistics that are explained in the course syllabus and/or this website, or have already been asked and answered on Discord and added to the [FAQs](faqs){:target="_blank"} on this site.
 
 {: .note }
-> **All lecture notes will be linked in the calendar below after sync class sessions.**
+> **All lecture notes are linked in the calendar below.**
 
 {% for module in site.modules %}
 {{ module }}
